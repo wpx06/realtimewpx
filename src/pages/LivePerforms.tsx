@@ -212,7 +212,9 @@ const LivePerforms = () => {
                         <Badge variant="secondary">{conversion.subid}</Badge>
                       </TableCell>
                       <TableCell className="py-1 px-2">
-                        <Badge variant="outline" className="text-xs">TRAFEE</Badge>
+                         <span className="font-semibold text-green-600 dark:text-green-400">
+                          ${conversion.network}
+                        </span>
                       </TableCell>
                       <TableCell className="py-1 px-2">
                         <CountryFlag 
