@@ -114,7 +114,7 @@ export const realtimeApi = {
     try {
       const response = await fetch('https://macyates.eu.org/api/get_conversions.php');
       if (!response.ok) {
-        throw new Error('Failed to fetch live conversions, conversionsLP');
+        throw new Error('Failed to fetch live conversions');
       }
       const data = await response.json();
       return data.map((item: any) => ({
