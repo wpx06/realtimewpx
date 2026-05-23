@@ -1,6 +1,6 @@
 <?php
 header('Content-Type: application/json');
-$conn = new mysqli('localhost', 'sobf5627_gilang', '@Gilang123', 'sobf5627_realtimegilang');
+$conn = new mysqli('localhost', 'uufvwqxx_wpx', '.kXts4dmGSrh', 'uufvwqxx_realtimewpx');
 if ($conn->connect_error) {
     echo json_encode(['error' => 'Database connection failed']);
     exit;
