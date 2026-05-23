@@ -3,7 +3,7 @@ import { HttpClient } from '@angular/common/http';
 
 @Injectable({ providedIn: 'root' })
 export class ClicksService {
-  private apiUrl = 'https://re.newbiee.my.id/api/visits_json.php';
+  private apiUrl = 'https://macyates.eu.org/api/visits_json.php';
 
   constructor(private http: HttpClient) {}
 
