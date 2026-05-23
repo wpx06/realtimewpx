@@ -92,7 +92,7 @@ const LivePerforms = () => {
                 <TableRow>
                   <TableHead className="h-8 px-2 text-xs">Time</TableHead>
                   <TableHead className="h-8 px-2 text-xs">SUB ID</TableHead>
-                  <TableHead className="h-8 px-2 text-xs">Geo</TableHead>
+                  <TableHead className="h-8 px-2 text-xs">COUNTRY</TableHead>
                   <TableHead className="h-8 px-2 text-xs">OS</TableHead>
                   <TableHead className="h-8 px-2 text-xs">Ref</TableHead>
                   <TableHead className="h-8 px-2 text-xs">IP Address</TableHead>
@@ -191,7 +191,7 @@ const LivePerforms = () => {
                   <TableHead className="h-8 px-2 text-xs">Time</TableHead>
                   <TableHead className="h-8 px-2 text-xs">SUB ID</TableHead>
                   <TableHead className="h-8 px-2 text-xs">Network</TableHead>
-                  <TableHead className="h-8 px-2 text-xs">Geo</TableHead>
+                  <TableHead className="h-8 px-2 text-xs">COUNTRY</TableHead>
                   <TableHead className="h-8 px-2 text-xs">Payouts</TableHead>
                 </TableRow>
               </TableHeader>
