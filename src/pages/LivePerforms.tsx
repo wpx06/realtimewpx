@@ -209,6 +209,9 @@ const LivePerforms = () => {
                         {formatTime(conversion.time)}
                       </TableCell>
                       <TableCell className="py-1 px-2">
+                        <Badge variant="secondary">{conversion.subid}</Badge>
+                      </TableCell>
+                      <TableCell className="py-1 px-2">
                         <Badge variant="outline" className="text-xs">TRAFEE</Badge>
                       </TableCell>
                       <TableCell className="py-1 px-2">
@@ -221,9 +224,6 @@ const LivePerforms = () => {
                         <span className="font-semibold text-green-600 dark:text-green-400">
                           ${conversion.payout}
                         </span>
-                      </TableCell>
-                      <TableCell className="py-1 px-2">
-                        <Badge variant="secondary">{conversion.subid}</Badge>
                       </TableCell>
                     </TableRow>
                   ))
