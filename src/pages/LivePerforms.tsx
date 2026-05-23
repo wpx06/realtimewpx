@@ -189,10 +189,10 @@ const LivePerforms = () => {
               <TableHeader>
                 <TableRow>
                   <TableHead className="h-8 px-2 text-xs">Time</TableHead>
+                  <TableHead className="h-8 px-2 text-xs">SUB ID</TableHead>
                   <TableHead className="h-8 px-2 text-xs">Network</TableHead>
                   <TableHead className="h-8 px-2 text-xs">Geo</TableHead>
                   <TableHead className="h-8 px-2 text-xs">Payouts</TableHead>
-                  <TableHead className="h-8 px-2 text-xs">SUB ID</TableHead>
                 </TableRow>
               </TableHeader>
               <TableBody>
