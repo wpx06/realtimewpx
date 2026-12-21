@@ -1,7 +1,7 @@
 <?php
 header('Access-Control-Allow-Origin: *');
 header('Content-Type: application/json');
-$conn = new mysqli('localhost', 'uufvwqxx_wpx', '.kXts4dmGSrh', 'uufvwqxx_realtimewpx');
+$conn = new mysqli('localhost', 'xsoxfbpq_wizard12', 'I&Lm)X4m2PxW}S2f', 'xsoxfbpq_wizard');
 if ($conn->connect_error) {
     echo json_encode(['error' => 'Database connection failed']);
     exit;
