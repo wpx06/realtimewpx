@@ -5,50 +5,26 @@ header('Access-Control-Allow-Methods: GET, POST');
 header('Access-Control-Allow-Headers: Content-Type');
 
 // Koneksi ke database
-$conn = new mysqli('localhost', 'uufvwqxx_wpx', '.kXts4dmGSrh', 'uufvwqxx_realtimewpx');
+$conn = new mysqli('localhost', 'xsoxfbpq_wizard12', 'I&Lm)X4m2PxW}S2f', 'xsoxfbpq_wizard');
 if ($conn->connect_error) {
-    die(json_encode(['error' => 'Database connection failed', 'detail' => $conn->connect_error]));
+    die(json_encode(['error' => 'Database connection failed']));
 }
-// Set timezone ke UTC
-$conn->query("SET time_zone = '+00:00'");
 
 // Insert klik
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $data = json_decode(file_get_contents('php://input'), true);
-    if (!$data) {
-        echo json_encode(['error' => 'Invalid JSON input']);
-        $conn->close();
-        exit;
-    }
-    $sub_id   = $data['sub_id'] ?? null;
-    $ip       = $data['ip'] ?? null;
-    $time     = $data['time'] ?? null;
-    $date     = $data['date'] ?? null;
-    $country  = $data['country'] ?? null;
-    $region   = $data['region'] ?? null;
-    $city     = $data['city'] ?? null;
-    $os       = $data['os'] ?? null;
-    $referer  = $data['referer'] ?? null;
-    $loc      = $data['loc'] ?? null;
-    $org      = $data['org'] ?? null;
-    $timezone = $data['timezone'] ?? null;
-    $user_agent = $data['user_agent'] ?? null;
-    $stmt = $conn->prepare("INSERT INTO clicks (sub_id, ip, time, date, country, region, city, os, referer, loc, org, timezone, user_agent) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)");
+    $stmt = $conn->prepare("INSERT INTO clicks (sub_id, ip, time, date, country, region, city, os, referer) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)");
     $stmt->bind_param(
-        "sssssssssssss",
-        $sub_id,
-        $ip,
-        $time,
-        $date,
-        $country,
-        $region,
-        $city,
-        $os,
-        $referer,
-        $loc,
-        $org,
-        $timezone,
-        $user_agent
+        "sssssssss",
+        $data['sub_id'],
+        $data['ip'],
+        $data['time'],
+        $data['date'],
+        $data['country'],
+        $data['region'],
+        $data['city'],
+        $data['os'],
+        $data['referer']
     );
     if ($stmt->execute()) {
         echo json_encode(['success' => true, 'id' => $stmt->insert_id]);
